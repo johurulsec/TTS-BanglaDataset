@@ -1,0 +1,16 @@
+torch
+torchaudio
+librosa
+numpy
+pandas
+tqdm
+scipy
+matplotlib
+coqui-tts
+bnlp-toolkit
+indic-nlp-library
+pesq
+pypesq
+pystoi
+fastdtw
+pyworld

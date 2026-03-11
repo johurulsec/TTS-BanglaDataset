@@ -1,0 +1,24 @@
+# Logs and databases
+logs/*.db
+logs/*.log
+
+# Audio outputs
+outputs/*.wav
+
+# Data
+data/
+
+# Environments
+venv/
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Others
+.ipynb_checkpoints/
+.vscode/
+.idea/
